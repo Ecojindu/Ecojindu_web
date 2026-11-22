@@ -68,7 +68,7 @@ export default async function HomePage() {
             </h2>
             <p className="mt-2 text-sm text-hero-tint/80 sm:text-base dark:text-white/75">
               Whether you are flying solo, traveling weekly on business, or booking a private team
-              delegation, Ecojindu delivers prompt, comfortable, zero-emission travel.
+              delegation, eShuttle delivers prompt, comfortable, zero-emission travel.
             </p>
           </div>
 
@@ -83,13 +83,13 @@ export default async function HomePage() {
                   Scheduled Airport Shuttle
                 </h3>
                 <p className="mt-2 text-sm text-hero-tint/80 leading-relaxed dark:text-white/75">
-                  4 guaranteed departures daily each way between Umuahia, Aba, and Sam Mbakwe Airport.
+                  Up to 4 departures daily between Umuahia and neighbouring airports.
                   Upload your flight ticket for instant matching or pick your departure time.
                 </p>
                 <ul className="mt-4 space-y-2 text-xs font-medium text-hero-tint/85 sm:text-sm dark:text-white/80">
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
-                    Fixed fares from {naira(sampleFare)}
+                    Fixed route fares
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
@@ -130,15 +130,15 @@ export default async function HomePage() {
                 <ul className="mt-4 space-y-2 text-xs font-medium text-hero-tint/85 sm:text-sm dark:text-white/80">
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
-                    Tier 1: 12 rides (3 months validity)
+                    Tier 1: 11 rides (3 months validity)
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
-                    Tier 2: 50 rides (12 months validity)
+                    Tier 3: Accumulate rides.
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
-                    Free rescheduling &amp; priority seating
+                    Free rescheduling &amp; premium perks
                   </li>
                 </ul>
               </div>
@@ -166,7 +166,7 @@ export default async function HomePage() {
                 <ul className="mt-4 space-y-2 text-xs font-medium text-hero-tint/85 sm:text-sm dark:text-white/80">
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
-                    Entire 14-seat vehicle exclusively yours
+                    Enjoy exclusive travel
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
@@ -208,10 +208,10 @@ export default async function HomePage() {
               id="terminals-heading"
               className="mt-3 text-display-sm font-extrabold tracking-tight text-hero-tint sm:text-display-md dark:text-white"
             >
-              Abia ↔ Sam Mbakwe Airport Hubs
+              Abia ↔ South-Eastern Airport Hubs
             </h2>
             <p className="mt-2 text-sm text-hero-tint/80 sm:text-base dark:text-white/75">
-              Strategically located terminals in Umuahia, Aba, and Owerri for seamless departures and arrivals.
+              Strategically located at the Nnenna Otti bus terminal, Umuahia for seamless departures and arrivals.
             </p>
           </div>
 
@@ -220,14 +220,14 @@ export default async function HomePage() {
               <span className="flex size-10 items-center justify-center rounded-xl bg-hero-tint/90 text-white">
                 <MapPin className="size-6" />
               </span>
-              <h3 className="mt-4 font-bold text-hero-tint dark:text-white">Nnenna Otti Bus Terminal</h3>
-              <p className="text-xs text-hero-tint/70 dark:text-white/60">Umuahia City Central</p>
+              <h3 className="mt-4 font-bold text-hero-tint dark:text-white">UMH - QOW</h3>
+              <p className="text-xs font-semibold text-leaf">Active route</p>
               <div className="mt-3 flex items-center gap-2 text-xs font-semibold text-hero-tint/90 dark:text-white/80">
                 <Clock className="size-4 text-leaf" />
-                <span>06:00 · 09:00 · 12:00 · 15:00</span>
+                <span>06:15 · 09:00 · 12:00 · 15:00</span>
               </div>
               <p className="mt-2 text-xs text-hero-tint/80 leading-relaxed dark:text-white/70">
-                Direct EV express via Umuahia–Owerri Road. Average transit time 90 minutes.
+                Direct trip from Umuahia to Sam mbakwe airport, Owerri. Estimated transit time 50 minutes.
               </p>
             </div>
 
@@ -235,14 +235,14 @@ export default async function HomePage() {
               <span className="flex size-10 items-center justify-center rounded-xl bg-hero-tint/90 text-white">
                 <MapPin className="size-6" />
               </span>
-              <h3 className="mt-4 font-bold text-hero-tint dark:text-white">Aba Central Terminal</h3>
-              <p className="text-xs text-hero-tint/70 dark:text-white/60">Aba Commercial Hub</p>
+              <h3 className="mt-4 font-bold text-hero-tint dark:text-white">UMH - UYO</h3>
+              <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">Coming soon</p>
               <div className="mt-3 flex items-center gap-2 text-xs font-semibold text-hero-tint/90 dark:text-white/80">
                 <Clock className="size-4 text-leaf" />
-                <span>06:00 · 09:00 · 12:00 · 15:00</span>
+                <span>06:15 · 09:00 · 12:00 · 15:00</span>
               </div>
               <p className="mt-2 text-xs text-hero-tint/80 leading-relaxed dark:text-white/70">
-                Pickups at Osisioma Junction and Owerrinta en route. Average transit time 85 minutes.
+                Direct trip from Umuahia to Victor Attah airport, Uyo. Estimated transit time 120 minutes.
               </p>
             </div>
 
@@ -250,14 +250,14 @@ export default async function HomePage() {
               <span className="flex size-10 items-center justify-center rounded-xl bg-hero-tint/90 text-white">
                 <MapPin className="size-6" />
               </span>
-              <h3 className="mt-4 font-bold text-hero-tint dark:text-white">Sam Mbakwe Airport Terminal</h3>
-              <p className="text-xs text-hero-tint/70 dark:text-white/60">Arrivals Hall, Owerri (QOW)</p>
+              <h3 className="mt-4 font-bold text-hero-tint dark:text-white">ABA - UYO</h3>
+              <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">Coming soon</p>
               <div className="mt-3 flex items-center gap-2 text-xs font-semibold text-hero-tint/90 dark:text-white/80">
                 <Clock className="size-4 text-leaf" />
-                <span>Synchronized with domestic flight arrivals</span>
+                <span>To be communicated</span>
               </div>
               <p className="mt-2 text-xs text-hero-tint/80 leading-relaxed dark:text-white/70">
-                Return legs meet incoming flights directly at the terminal with marked passenger reception.
+                To be communicated.
               </p>
             </div>
           </div>

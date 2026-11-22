@@ -74,7 +74,7 @@ export function BookHome({ className }: { className?: string }) {
             Umuahia, Aba and Sam Mbakwe Airport.
           </p>
           <p className="mt-5 hidden text-sm text-ink-muted dark:text-cream-100/70 lg:block">
-            4 departures daily · 100% electric · QR ticket after payment
+            up to 4 departures daily · 100% electric · QR ticket after payment
           </p>
         </div>
 
@@ -124,9 +124,9 @@ export function BookHome({ className }: { className?: string }) {
                     ? "grid-rows-[1fr]"
                     : "grid-rows-[0fr]"
                   : cn(
-                      "transition-[grid-template-rows] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]",
-                      uploadOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]",
-                    ),
+                    "transition-[grid-template-rows] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]",
+                    uploadOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]",
+                  ),
               )}
               aria-hidden={!uploadOpen}
             >
