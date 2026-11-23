@@ -15,7 +15,7 @@ import {
   Zap,
 } from "lucide-react";
 
-import { HomeFaqSection } from "@/components/home-faq-section";
+import { HomeReviewsSection } from "@/components/home-reviews-section";
 import { HomeHeroSection } from "@/components/home-hero-section";
 
 import { HowItWorksSection } from "@/components/how-it-works-section";
@@ -299,11 +299,11 @@ export default async function HomePage() {
                 Zero Tailpipe Emissions
               </div>
               <h2 className="mt-2 text-xl font-extrabold text-white drop-shadow-sm sm:text-2xl lg:text-3xl">
-                100% Electric · 14-Seat Wuling EV Shuttles
+                100% Electric · Tech-driven mobility EV Shuttles
               </h2>
               <p className="mt-1.5 max-w-2xl text-xs text-white/95 leading-relaxed drop-shadow-sm sm:text-sm">
-                Quiet, air-conditioned, zero-tailpipe travel between Abia state hubs and Sam Mbakwe
-                Airport, Owerri. Certified drivers, onboard safety, and dependable scheduling.
+                Quiet, air-conditioned, zero-tailpipe travel between Abia state hubs and South-eastern
+                Airports and other destinations. Certified drivers, onboard safety, and dependable scheduling.
               </p>
 
               <div className="mt-3.5 flex flex-wrap items-center gap-2.5 text-xs font-semibold text-white sm:text-sm">
@@ -321,8 +321,8 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 7. FAQs */}
-      <HomeFaqSection />
+      {/* 7. Passenger Reviews */}
+      <HomeReviewsSection />
 
       {/* 8. Final Conversion CTA */}
       <section className="border-t border-cream-300/80 bg-cream-50 py-12 sm:py-16 dark:border-white/10 dark:bg-[var(--page-bg)]">
@@ -331,8 +331,8 @@ export default async function HomePage() {
             Ready to Catch Your Flight?
           </h2>
           <p className="mx-auto mt-2 max-w-lg text-sm text-hero-tint/80 sm:text-base dark:text-white/75">
-            Book your seat online in under two minutes, or create an account to manage your rides
-            and subscription passes.
+            Book your seat online in under two minutes, or check our FAQ for answers
+            to common questions.
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
             <Button asChild size="lg" className="bg-hero-tint/90 px-8 font-bold text-white shadow-soft hover:bg-hero-tint/80 dark:bg-leaf dark:text-hero-tint">
@@ -342,7 +342,7 @@ export default async function HomePage() {
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-hero-tint/25 bg-white px-6 font-semibold text-hero-tint hover:bg-hero-tint/5 dark:border-white/20 dark:bg-transparent dark:text-white">
-              <Link href="/auth/register?next=/book">Create Passenger Account</Link>
+              <Link href="/help">Frequently Asked Questions</Link>
             </Button>
           </div>
         </div>

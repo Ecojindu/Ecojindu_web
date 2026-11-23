@@ -19,10 +19,10 @@ export default function HelpPage() {
     <div className="bg-white py-8 sm:py-12 lg:py-14">
       <div className="container">
         <FaqSectionLayout
-          heading="Help"
+          heading="Frequently Asked Questions"
           headingId="help-heading"
           headingLevel="h1"
-          description="Plain answers for travellers. Still stuck? WhatsApp or email us."
+          description="Find answers to frequently asked questions: bookings, discounts, boarding and luggage before booking your trips."
           footer={
             <>
               {!productConfig.railTransfersLive ? (
