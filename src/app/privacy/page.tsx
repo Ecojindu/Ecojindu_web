@@ -5,14 +5,14 @@ import { config } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "What personal data Ecojindu Shuttle collects, why, and who we share it with.",
+  description: "What personal data e-Shuttle collects, why, and who we share it with.",
 };
 
 export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      intro="Ecojindu Shuttle collects only what it needs to sell you a seat, get you to the airport and keep you informed about your trip. We handle personal data in line with the Nigeria Data Protection Act 2023."
+      intro="e-Shuttle collects only what it needs to sell you a seat, get you to the airport and keep you informed about your trip. We handle personal data in line with the Nigeria Data Protection Act 2023."
     >
       <section>
         <h2>What we collect</h2>

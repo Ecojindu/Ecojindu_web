@@ -18,8 +18,8 @@ const sans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(config.siteUrl),
   title: {
-    default: "Ecojindu Shuttle — Umuahia & Aba to Sam Mbakwe Airport",
-    template: "%s · Ecojindu Shuttle",
+    default: "e-Shuttle — Umuahia & Aba to Sam Mbakwe Airport",
+    template: "%s · e-Shuttle",
   },
   description:
     "Scheduled, zero-emission electric shuttles between Umuahia, Aba and Sam Mbakwe Airport, Owerri. " +
@@ -33,17 +33,17 @@ export const metadata: Metadata = {
     "electric shuttle Nigeria",
   ],
   openGraph: {
-    title: "Ecojindu Shuttle — Bridging Cities, Powering Green Mobility",
+    title: "e-Shuttle — Bridging Cities, Powering Green Mobility",
     description:
       "Scheduled electric airport shuttles across Abia State. Book a seat, confirm, pay — QR ticket in a few taps.",
     url: config.siteUrl,
-    siteName: "Ecojindu Shuttle",
+    siteName: "e-Shuttle",
     locale: "en_NG",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ecojindu Shuttle",
+    title: "e-Shuttle",
     description: "Scheduled electric airport shuttles across Abia State.",
   },
   robots: { index: true, follow: true },
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Ecojindu",
+    title: "e-Shuttle",
   },
 };
 

@@ -55,6 +55,8 @@ function PaymentCallback() {
       router.replace(`/booking/${data.booking_ref}?new=1`);
     } else if (data?.paid && data.subscription_id) {
       router.replace("/dashboard?subscribed=1");
+    } else if (data?.paid && data.charter_reference) {
+      router.replace(`/charter/${data.charter_reference}?paid=1`);
     }
   }, [data, router]);
 

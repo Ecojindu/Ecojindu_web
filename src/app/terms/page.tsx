@@ -5,19 +5,19 @@ import { LegalPage } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "The terms for booking and travelling with Ecojindu Shuttle.",
+  description: "The terms for booking and travelling with e-Shuttle.",
 };
 
 export default function TermsPage() {
   return (
     <LegalPage
       title="Terms of Service"
-      intro="These terms apply when you book a seat or travel with Ecojindu Shuttle, on this website or on WhatsApp. By booking, you agree to them."
+      intro="These terms apply when you book a seat or travel with e-Shuttle, on this website or on WhatsApp. By booking, you agree to them."
     >
       <section>
         <h2>The service</h2>
         <p>
-          Ecojindu Shuttle runs scheduled electric shuttles between Umuahia, Aba and Sam Mbakwe Airport, Owerri,
+          e-Shuttle runs scheduled electric shuttles between Umuahia, Aba and Sam Mbakwe Airport, Owerri,
           on a published timetable. We also offer ride subscriptions and private vehicle charters.
         </p>
       </section>

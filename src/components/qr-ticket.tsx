@@ -54,7 +54,7 @@ export function QrTicket({
               <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-leaf-light">
                 Boarding pass
               </p>
-              <p className="mt-1 text-lg font-extrabold tracking-tight text-white">Ecojindu Shuttle</p>
+              <p className="mt-1 text-lg font-extrabold tracking-tight text-white">e-Shuttle</p>
             </div>
             <Ticket className="size-6 text-leaf" aria-hidden />
           </div>

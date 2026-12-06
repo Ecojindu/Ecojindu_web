@@ -9,7 +9,7 @@ import { naira, todayISO } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Timetable",
   description:
-    "Browse Ecojindu Shuttle departures from Umuahia and Aba to Sam Mbakwe Airport. Fixed fares, live seat counts.",
+    "Browse e-Shuttle departures from Umuahia and Aba to Sam Mbakwe Airport. Fixed fares, live seat counts.",
 };
 
 export default async function SearchPage({

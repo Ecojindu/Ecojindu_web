@@ -6,9 +6,14 @@ import type {
   Booking,
   CharterResponse,
   BookingCreateResponse,
+  CouponItem,
+  CouponValidateResponse,
   FlightStatus,
   PaymentVerification,
   Plan,
+  ReferralActivityItem,
+  ReferralOverview,
+  ReferralValidateResponse,
   Route,
   ShuttleSuggestion,
   Subscription,
@@ -206,7 +211,8 @@ export const api = {
     seats_male?: number;
     seats_female?: number;
     source?: string;
-  }) => request<BookingCreateResponse>("/v1/bookings", { method: "POST", body }),
+    coupon_code?: string | null;
+  }) => request<BookingCreateResponse>("/v1/bookings", { method: "POST", body, auth: true }),
 
   createSubscriptionBooking: (body: {
     trip_id: string;
@@ -260,8 +266,13 @@ export const api = {
     request<Subscription | null>("/v1/subscriptions/mine/active", { auth: true }),
 
   // Auth
-  register: (body: { full_name: string; phone: string; email?: string; password: string }) =>
-    request<AuthResponse>("/v1/auth/register", { method: "POST", body }),
+  register: (body: {
+    full_name: string;
+    phone: string;
+    email?: string;
+    password: string;
+    referral_code?: string | null;
+  }) => request<AuthResponse>("/v1/auth/register", { method: "POST", body }),
 
   login: (body: { identifier: string; password: string }) =>
     request<AuthResponse>("/v1/auth/login", { method: "POST", body }),
@@ -304,6 +315,25 @@ export const api = {
 
   lookupCharter: (reference: string, phone: string) =>
     request<CharterResponse>("/v1/charter/lookup", { method: "POST", body: { reference, phone } }),
+
+  publicCharter: (reference: string, token: string) =>
+    request<CharterResponse>(`/v1/charter/public/${reference}`, { params: { token } }),
+
+  // Referrals & Coupons
+  validateReferralCode: (code: string) =>
+    request<ReferralValidateResponse>("/v1/referrals/validate", { params: { code } }),
+
+  myReferralOverview: () =>
+    request<ReferralOverview>("/v1/referrals/me", { auth: true }),
+
+  myReferralHistory: () =>
+    request<ReferralActivityItem[]>("/v1/referrals/me/history", { auth: true }),
+
+  myCoupons: (status?: string) =>
+    request<CouponItem[]>("/v1/coupons/me", { auth: true, params: { status } }),
+
+  validateCoupon: (body: { code: string; trip_id: string; seats: number }) =>
+    request<CouponValidateResponse>("/v1/coupons/validate", { method: "POST", body, auth: true }),
 
   ticketImageUrl: (ref: string) => `${config.apiBaseUrl}/v1/tickets/${ref}/qr.png`,
 

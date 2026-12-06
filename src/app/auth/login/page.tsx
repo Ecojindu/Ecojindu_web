@@ -131,7 +131,14 @@ function LoginForm() {
 
         <p className="mt-6 text-center text-sm text-ink-muted dark:text-cream-100/70">
           New here?{" "}
-          <Link href="/auth/register" className="font-semibold text-moss dark:text-leaf hover:underline">
+          <Link
+            href={
+              params.get("next")
+                ? `/auth/register?next=${encodeURIComponent(params.get("next") as string)}`
+                : "/auth/register"
+            }
+            className="font-semibold text-moss dark:text-leaf hover:underline"
+          >
             Create an account
           </Link>
         </p>

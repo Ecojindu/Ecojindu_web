@@ -129,7 +129,10 @@ export interface Booking {
   seats_male: number;
   seats_female: number;
   seat_numbers: string[];
+  original_amount_kobo?: number | null;
+  discount_kobo?: number;
   amount_kobo: number;
+  coupon_id?: string | null;
   source: string;
   status: BookingStatus;
   hold_expires_at: string | null;
@@ -138,6 +141,7 @@ export interface Booking {
   created_at: string;
   trip: Trip | null;
   ticket: Ticket | null;
+  payment?: PaymentInit | null;
 }
 
 export interface PaymentInit {
@@ -226,6 +230,7 @@ export interface PaymentVerification {
   paid: boolean;
   booking_ref: string | null;
   subscription_id: string | null;
+  charter_reference?: string | null;
   message: string;
 }
 
@@ -274,4 +279,68 @@ export interface FlightStatus {
   departure_estimated: string | null;
   arrival_airport: string | null;
   delay_minutes: number | null;
+}
+
+export interface ReferralValidateResponse {
+  valid: boolean;
+  code: string;
+  message: string | null;
+  referrer_first_name: string | null;
+}
+
+export interface ReferralOverview {
+  referral_code: string;
+  referral_link: string;
+  program_active: boolean;
+  current_reward_percentage: number;
+  coupon_validity_days: number;
+  total_referrals: number;
+  pending_referrals: number;
+  successful_referrals: number;
+  coupons_earned: number;
+  available_coupons: number;
+  redeemed_coupons: number;
+  total_discount_saved_kobo: number;
+}
+
+export interface ReferralActivityItem {
+  id: string;
+  referred_user_display: string;
+  code_used: string;
+  status: "pending" | "qualified" | "rewarded" | "rejected" | "revoked" | string;
+  reward_percentage: number | null;
+  reward_coupon_code: string | null;
+  attributed_at: string;
+  qualified_at: string | null;
+  rewarded_at: string | null;
+  rejection_reason: string | null;
+}
+
+export interface CouponItem {
+  id: string;
+  code: string;
+  user_id: string;
+  source_type: string;
+  referral_id: string | null;
+  discount_type: string;
+  discount_percentage: number | string;
+  max_discount_kobo: number | null;
+  min_booking_amount_kobo: number;
+  eligible_service_types: string[];
+  status: "available" | "reserved" | "redeemed" | "expired" | "revoked" | string;
+  reserved_booking_id: string | null;
+  reserved_at: string | null;
+  redeemed_at: string | null;
+  expires_at: string | null;
+  revoked_reason: string | null;
+  created_at: string;
+}
+
+export interface CouponValidateResponse {
+  valid: boolean;
+  coupon: CouponItem | null;
+  original_amount_kobo: number;
+  discount_kobo: number;
+  final_amount_kobo: number;
+  message: string;
 }

@@ -6,11 +6,11 @@ import { BookHome } from "@/components/upload-go-home";
 import { config } from "@/lib/config";
 
 export const metadata: Metadata = {
-  title: "Book a Seat — Ecojindu Airport Shuttle",
+  title: "Book a Seat — e-Shuttle Airport Service",
   description:
     "Book your scheduled 100% electric shuttle between Umuahia, Aba and Sam Mbakwe Airport. Upload your flight ticket or select your departure.",
   openGraph: {
-    title: "Book a Seat — Ecojindu Airport Shuttle",
+    title: "Book a Seat — e-Shuttle Airport Service",
     description:
       "Direct scheduled zero-emission EV airport transfers across Abia State. Instant QR pass to board.",
     url: `${config.siteUrl}/book`,

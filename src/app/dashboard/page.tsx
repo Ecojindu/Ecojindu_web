@@ -9,6 +9,7 @@ import {
   ArrowRight,
   CalendarPlus,
   Check,
+  Gift,
   History,
   Sparkles,
   Ticket as TicketIcon,
@@ -140,6 +141,31 @@ function Dashboard() {
           )}
           <SearchWidget compact />
         </section>
+
+        {/* Referrals & Coupons entry */}
+        <Card className="mt-6 border border-forest/10 bg-[#EAF5EC]/70 p-5 dark:border-white/10 dark:bg-forest-light/20">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div className="flex items-start gap-3">
+              <span className="grid size-10 shrink-0 place-items-center rounded-2xl bg-forest text-leaf-light">
+                <Gift className="size-5" aria-hidden />
+              </span>
+              <div>
+                <h2 className="text-base font-extrabold text-forest dark:text-cream-50">
+                  Referrals &amp; Discount Coupons
+                </h2>
+                <p className="mt-0.5 text-sm text-ink-muted dark:text-cream-100/75">
+                  Share your invite link and track percentage coupons unlocked by completed friend rides.
+                </p>
+              </div>
+            </div>
+            <Button asChild variant="outline">
+              <Link href="/dashboard/referrals">
+                Open Referrals
+                <ArrowRight aria-hidden />
+              </Link>
+            </Button>
+          </div>
+        </Card>
 
         {/* Tabs */}
         <div

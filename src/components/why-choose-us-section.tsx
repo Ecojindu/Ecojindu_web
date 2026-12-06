@@ -60,7 +60,7 @@ export function WhyChooseUsSection() {
               Airport runs that respect your time and your wallet.
             </h3>
             <p className="mt-4 text-pretty text-base leading-relaxed text-white/90">
-              Ecojindu connects Umuahia and Aba to Sam Mbakwe Airport with scheduled electric
+              e-Shuttle connects Umuahia and Aba to Sam Mbakwe Airport with scheduled electric
               shuttles, transparent pricing, and booking in three taps — upload your flight ticket,
               confirm, and pay.
             </p>

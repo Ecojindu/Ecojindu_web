@@ -9,6 +9,7 @@ import { useForm } from "react-hook-form";
 import { ArrowLeft, Minus, Plus } from "lucide-react";
 
 import { lastPickup, rememberPickup } from "@/components/upload-go-home";
+import { CouponCheckoutBox } from "@/components/coupon-checkout-box";
 import { StickyActionBar } from "@/components/sticky-action-bar";
 import { Alert } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
@@ -28,7 +29,7 @@ import {
   naira,
 } from "@/lib/utils";
 import { passengerSchema, type PassengerInput } from "@/lib/validation";
-import type { ShuttleSuggestion, TicketExtraction, Trip } from "@/lib/types";
+import type { CouponValidateResponse, ShuttleSuggestion, TicketExtraction, Trip } from "@/lib/types";
 
 interface UploadGoState {
   extraction: TicketExtraction;
@@ -55,6 +56,7 @@ export default function ConfirmPage() {
   const [pickupSheet, setPickupSheet] = React.useState(false);
   const [submitting, setSubmitting] = React.useState(false);
   const [sex, setSex] = React.useState<"male" | "female" | "">("");
+  const [appliedCoupon, setAppliedCoupon] = React.useState<CouponValidateResponse | null>(null);
 
   const form = useForm<PassengerInput>({
     resolver: zodResolver(passengerSchema),
@@ -159,6 +161,7 @@ export default function ConfirmPage() {
         seats,
         ...sexPayload,
         source: "web_upload_go",
+        coupon_code: appliedCoupon?.valid ? appliedCoupon.coupon?.code ?? null : null,
       });
     },
   });
@@ -234,7 +237,9 @@ export default function ConfirmPage() {
     seats,
     productConfig.singleFareKobo,
   );
-  const displayTotal = canUseCredits ? "1 ride credit" : total.label;
+  const payableKobo =
+    !canUseCredits && appliedCoupon?.valid ? appliedCoupon.final_amount_kobo : total.kobo;
+  const displayTotal = canUseCredits ? "1 ride credit" : naira(payableKobo);
 
   return (
     <div className="container max-w-lg pb-36 pt-6">
@@ -389,6 +394,17 @@ export default function ConfirmPage() {
           </div>
         </div>
       </section>
+
+      {trip && (
+        <CouponCheckoutBox
+          tripId={trip.id}
+          seats={seats}
+          originalFareKobo={total.kobo}
+          disabled={canUseCredits}
+          appliedCoupon={appliedCoupon}
+          onApply={setAppliedCoupon}
+        />
+      )}
 
       {state.extraction.flight_number ? (
         <p className="mt-4 text-xs text-ink-soft dark:text-cream-100/70">

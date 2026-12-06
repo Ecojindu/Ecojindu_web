@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 
 import { StopConnector } from "@/components/brand";
+import { CouponCheckoutBox } from "@/components/coupon-checkout-box";
 import { Alert } from "@/components/ui/alert";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -34,7 +35,7 @@ import { openCheckout, preloadPaystack } from "@/lib/paystack";
 import { productConfig } from "@/lib/product-config";
 import { durationLabel, fareTotal, formatDateLong, formatTime, naira } from "@/lib/utils";
 import { passengerSchema, type PassengerInput } from "@/lib/validation";
-import type { Trip } from "@/lib/types";
+import type { CouponValidateResponse, Trip } from "@/lib/types";
 
 export default function BookPage() {
   return (
@@ -73,6 +74,7 @@ function BookingFlow() {
     return fromSex || Math.max(1, Number(params.get("seats") ?? 1));
   });
   const [submitting, setSubmitting] = React.useState(false);
+  const [appliedCoupon, setAppliedCoupon] = React.useState<CouponValidateResponse | null>(null);
 
   // Only send a split when it accounts for every seat — the backend rejects a
   // partial one, and inventing the difference would corrupt the reporting.
@@ -137,6 +139,7 @@ function BookingFlow() {
         seats_male: sexRecorded ? male : undefined,
         seats_female: sexRecorded ? female : undefined,
         source: "web",
+        coupon_code: appliedCoupon?.valid ? appliedCoupon.coupon?.code ?? null : null,
       });
     },
   });
@@ -212,7 +215,8 @@ function BookingFlow() {
   const totalKobo = canUseCredits
     ? 0
     : fareTotal(trip.fare_kobo, seats, productConfig.singleFareKobo).kobo;
-  const total = totalKobo;
+  const total =
+    !canUseCredits && appliedCoupon?.valid ? appliedCoupon.final_amount_kobo : totalKobo;
 
   return (
     <div className="container py-6 lg:py-10">
@@ -389,6 +393,15 @@ function BookingFlow() {
                 <Row label="Passengers" value={`${male} male · ${female} female`} />
               )}
             </dl>
+
+            <CouponCheckoutBox
+              tripId={trip.id}
+              seats={seats}
+              originalFareKobo={totalKobo}
+              disabled={canUseCredits}
+              appliedCoupon={appliedCoupon}
+              onApply={setAppliedCoupon}
+            />
 
             <div className="mt-5 flex items-baseline justify-between rounded-xl bg-cream-100 px-4 py-4 dark:bg-forest-dark/70">
               <span className="text-sm font-semibold text-ink-muted dark:text-cream-100/80">Total</span>

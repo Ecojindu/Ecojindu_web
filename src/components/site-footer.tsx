@@ -171,7 +171,7 @@ export function SiteFooter() {
 
             <div className="mt-8 flex flex-col gap-3 border-t border-white/40 pt-6 text-xs text-white/80 sm:mt-12 sm:flex-row sm:items-center sm:justify-between sm:pt-7">
               <p suppressHydrationWarning>
-                © {new Date().getFullYear()} Ecojindu Shuttle. All rights reserved.
+                © {new Date().getFullYear()} e-Shuttle. All rights reserved.
               </p>
               <p>Operated in partnership with Abia State · Powered by 100% electric vehicles.</p>
             </div>

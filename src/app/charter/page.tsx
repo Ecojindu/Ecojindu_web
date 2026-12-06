@@ -10,7 +10,7 @@ import { naira } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Charter a vehicle",
   description:
-    "Request a private Ecojindu EV for groups. Route, date, passengers — we call you back with a quote.",
+    "Request a private e-Shuttle EV for groups. Route, date, passengers — we call you back with a quote.",
 };
 
 export default async function CharterPage() {

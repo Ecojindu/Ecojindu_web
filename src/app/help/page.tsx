@@ -10,7 +10,7 @@ import { productConfig } from "@/lib/product-config";
 
 export const metadata: Metadata = {
   title: "Help & FAQ",
-  description: "Answers about Ecojindu Shuttle routes, fares, cancellations and QR tickets.",
+  description: "Answers about e-Shuttle routes, fares, cancellations and QR tickets.",
 };
 
 /** FAQ answers are in the server HTML — not loaded after hydration. */
@@ -37,7 +37,7 @@ export default function HelpPage() {
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center">
                 <Button asChild variant="whatsapp" size="lg" className="sm:min-w-[14rem]">
                   <a
-                    href={whatsappLink()}
+                    href={whatsappLink("Hi e-Shuttle, I need help with a booking.")}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

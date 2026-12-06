@@ -11,7 +11,7 @@ export function HomeHeroSection({ fareLabel: _fareLabel }: { fareLabel?: string 
   return (
     <section
       className="relative flex min-h-[calc(100svh-60px)] min-h-[calc(100dvh-60px)] snap-start flex-col justify-center overflow-hidden bg-hero-tint pb-16 pt-6 sm:min-h-[500px] sm:py-10 lg:min-h-[540px] lg:py-12"
-      aria-label="Ride Smart. Arrive On Time. — Ecojindu airport shuttle"
+      aria-label="Ride Smart. Arrive On Time. — e-Shuttle airport shuttle"
     >
       {/* ── Main Full-Bleed Background Image with Left-Side Partial Blur ── */}
       <div className="absolute inset-0 z-0">

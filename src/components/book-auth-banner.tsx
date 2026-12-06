@@ -38,7 +38,7 @@ export function BookAuthBanner() {
           <Sparkles className="size-5" aria-hidden />
         </span>
         <p className="text-xs text-hero-tint/90 sm:text-sm dark:text-white/90">
-          Have an Ecojindu account or subscription pass?
+          Have an e-Shuttle account or subscription pass?
         </p>
       </div>
       <div className="flex items-center gap-2">

@@ -7,7 +7,7 @@ import { config } from "@/lib/config";
 export const metadata: Metadata = {
   title: "Manage booking",
   description:
-    "Look up an Ecojindu Shuttle booking with your reference and phone number. View QR, resend ticket, or cancel.",
+    "Look up an e-Shuttle booking with your reference and phone number. View QR, resend ticket, or cancel.",
 };
 
 export default function ManagePage() {

@@ -16,6 +16,7 @@ interface AuthContextValue {
     phone: string;
     email?: string;
     password: string;
+    referral_code?: string | null;
   }) => Promise<User>;
   signOut: () => void;
   refreshUser: () => Promise<void>;
@@ -51,7 +52,13 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const signUp = React.useCallback(
-    async (input: { full_name: string; phone: string; email?: string; password: string }) => {
+    async (input: {
+      full_name: string;
+      phone: string;
+      email?: string;
+      password: string;
+      referral_code?: string | null;
+    }) => {
       const result = await api.register(input);
       tokenStore.save(result.tokens, result.user);
       setUserState(result.user);

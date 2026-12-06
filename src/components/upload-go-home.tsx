@@ -67,7 +67,7 @@ export function BookHome({ className }: { className?: string }) {
             Book a seat
           </p>
           <h1 className="mt-2 text-balance text-display-sm font-extrabold tracking-tight text-forest dark:text-cream-50 sm:text-display-md">
-            Ecojindu Shuttle
+            e-Shuttle
           </h1>
           <p className="mt-3 max-w-md text-pretty text-base text-ink-muted dark:text-cream-100/80">
             Choose your route, date and seats — then confirm and pay. Electric shuttles between

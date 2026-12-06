@@ -8,7 +8,7 @@ import { useMutation } from "@tanstack/react-query";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
-import { Search, Send, XCircle } from "lucide-react";
+import { CreditCard, Search, Send, XCircle } from "lucide-react";
 
 import { QrTicket } from "@/components/qr-ticket";
 import { Alert } from "@/components/ui/alert";
@@ -18,6 +18,8 @@ import { Field } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/components/ui/toast";
 import { ApiError, api } from "@/lib/api";
+import { openCheckout } from "@/lib/paystack";
+import { naira } from "@/lib/utils";
 import { lookupSchema } from "@/lib/validation";
 import type { Booking } from "@/lib/types";
 
@@ -149,9 +151,29 @@ function ManageBooking() {
             ) : booking.status === "pending_payment" ? (
               <Alert variant="warning" title="Payment isn't complete">
                 <p>
-                  Your seats are only held briefly. Start a new booking if the hold has already
-                  lapsed.
+                  Your seats are only held briefly. Complete payment to lock them in or start a
+                  new booking if the hold has already lapsed.
                 </p>
+                {booking.payment && (
+                  <Button
+                    size="lg"
+                    block
+                    className="mt-4"
+                    onClick={async () => {
+                      if (!booking.payment) return;
+                      await openCheckout(booking.payment, {
+                        onSuccess: (reference) => {
+                          window.location.href = `/booking/callback?reference=${reference}`;
+                        },
+                        onCancel: () => undefined,
+                        onError: (msg) => toast(msg, "error"),
+                      });
+                    }}
+                  >
+                    <CreditCard aria-hidden />
+                    Pay {naira(booking.amount_kobo)} now
+                  </Button>
+                )}
               </Alert>
             ) : (
               <QrTicket booking={booking} />

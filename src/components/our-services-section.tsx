@@ -55,7 +55,7 @@ export function OurServicesSection() {
             <div className="mx-auto w-full max-w-md lg:max-w-lg">
               <Image
                 src="/images/our-services-shuttles-cropped.png"
-                alt="Ecojindu shuttle fleet — white and dark vehicles"
+                alt="e-Shuttle fleet — white and dark electric vehicles"
                 width={534}
                 height={302}
                 sizes="(max-width: 1024px) 90vw, 480px"

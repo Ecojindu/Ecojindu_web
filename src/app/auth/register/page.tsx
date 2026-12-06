@@ -14,8 +14,9 @@ import { Card } from "@/components/ui/card";
 import { Field } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/components/ui/toast";
-import { ApiError } from "@/lib/api";
+import { ApiError, api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
+import type { ReferralValidateResponse } from "@/lib/types";
 import { registerSchema } from "@/lib/validation";
 
 type FormValues = z.input<typeof registerSchema>;
@@ -35,6 +36,32 @@ function RegisterForm() {
   const { toast } = useToast();
   const [showPassword, setShowPassword] = React.useState(false);
   const [submitting, setSubmitting] = React.useState(false);
+  const initialRef = (params.get("ref") ?? "").trim().toUpperCase();
+  const [referralCode, setReferralCode] = React.useState(initialRef);
+  const [refCheck, setRefCheck] = React.useState<ReferralValidateResponse | null>(null);
+
+  React.useEffect(() => {
+    const trimmed = referralCode.trim().toUpperCase();
+    if (trimmed.length < 3) {
+      setRefCheck(null);
+      return;
+    }
+    let active = true;
+    const timer = setTimeout(() => {
+      api
+        .validateReferralCode(trimmed)
+        .then((res) => {
+          if (active) setRefCheck(res);
+        })
+        .catch(() => {
+          if (active) setRefCheck(null);
+        });
+    }, 250);
+    return () => {
+      active = false;
+      clearTimeout(timer);
+    };
+  }, [referralCode]);
 
   const form = useForm<FormValues>({
     resolver: zodResolver(registerSchema),
@@ -51,6 +78,7 @@ function RegisterForm() {
         phone: parsed.phone,
         email: parsed.email,
         password: parsed.password,
+        referral_code: referralCode.trim().toUpperCase() || null,
       });
       toast("Account created. Welcome aboard.", "success");
       router.push(params.get("next") ?? "/dashboard");
@@ -147,6 +175,28 @@ function RegisterForm() {
               </div>
             </Field>
 
+            <Field
+              label="Referral code"
+              htmlFor="referral_code"
+              optional
+              hint={
+                refCheck
+                  ? refCheck.valid
+                    ? refCheck.message ?? "Valid referral code."
+                    : refCheck.message ?? "Referral code not found."
+                  : "Have an invite code from a friend? Enter it before signing up."
+              }
+              error={refCheck && !refCheck.valid ? refCheck.message ?? undefined : undefined}
+            >
+              <Input
+                id="referral_code"
+                value={referralCode}
+                onChange={(e) => setReferralCode(e.target.value.toUpperCase())}
+                placeholder="ES-ABC1234"
+                className="uppercase"
+              />
+            </Field>
+
             <Button
               type="submit"
               block
@@ -163,7 +213,14 @@ function RegisterForm() {
 
         <p className="mt-6 text-center text-sm text-ink-muted dark:text-cream-100/70">
           Already have an account?{" "}
-          <Link href="/auth/login" className="font-semibold text-moss dark:text-leaf hover:underline">
+          <Link
+            href={
+              params.get("next")
+                ? `/auth/login?next=${encodeURIComponent(params.get("next") as string)}`
+                : "/auth/login"
+            }
+            className="font-semibold text-moss dark:text-leaf hover:underline"
+          >
             Sign in
           </Link>
         </p>

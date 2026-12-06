@@ -20,6 +20,7 @@ async function serverGet<T>(path: string, params?: Record<string, string | numbe
     const response = await fetch(url.toString(), {
       next: { revalidate: 60 },
       headers: { Accept: "application/json" },
+      signal: AbortSignal.timeout(4000),
     });
     if (!response.ok) return null;
     return (await response.json()) as T;

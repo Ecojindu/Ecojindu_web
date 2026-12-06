@@ -8,14 +8,14 @@ import { naira } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Refund & Cancellation Policy",
-  description: "How to cancel an Ecojindu Shuttle booking and when you get your money back.",
+  description: "How to cancel an e-Shuttle booking and when you get your money back.",
 };
 
 export default function RefundsPage() {
   return (
     <LegalPage
       title="Refund & Cancellation Policy"
-      intro="Plans change. This page explains how to cancel a seat on an Ecojindu Shuttle departure and how refunds are paid."
+      intro="Plans change. This page explains how to cancel a seat on an e-Shuttle departure and how refunds are paid."
     >
       <section>
         <h2>Fares</h2>

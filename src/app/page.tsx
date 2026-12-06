@@ -17,7 +17,7 @@ import {
 
 import { HomeReviewsSection } from "@/components/home-reviews-section";
 import { HomeHeroSection } from "@/components/home-hero-section";
-
+import { HomeReferralSection } from "@/components/home-referral-section";
 import { HowItWorksSection } from "@/components/how-it-works-section";
 import { Button } from "@/components/ui/button";
 import { config } from "@/lib/config";
@@ -26,11 +26,11 @@ import { getRoutes } from "@/lib/server-api";
 import { naira } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Ecojindu Shuttle — 100% Electric Airport Transfers across Abia State",
+  title: "e-Shuttle — 100% Electric Airport Transfers across Abia State",
   description:
     "Scheduled zero-emission EV shuttles between Umuahia, Aba and Sam Mbakwe Airport (Owerri). Fixed fares, subscription tiers, private charter, and instant QR boarding pass.",
   openGraph: {
-    title: "Ecojindu Shuttle — Zero-Emission Airport Travel",
+    title: "e-Shuttle — Zero-Emission Airport Travel",
     description:
       "Electric airport shuttles across Abia State. Book your seat, explore frequent flyer subscription tiers, or charter an EV.",
     url: config.siteUrl,
@@ -68,7 +68,7 @@ export default async function HomePage() {
             </h2>
             <p className="mt-2 text-sm text-hero-tint/80 sm:text-base dark:text-white/75">
               Whether you are flying solo, traveling weekly on business, or booking a private team
-              delegation, eShuttle delivers prompt, comfortable, zero-emission travel.
+              delegation, e-Shuttle delivers prompt, comfortable, zero-emission travel.
             </p>
           </div>
 
@@ -264,6 +264,8 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* 4b. Referral Program Section — directly below Stations & Routes */}
+      <HomeReferralSection />
 
 
 

@@ -3,9 +3,9 @@
 import * as React from "react";
 import { Suspense } from "react";
 import Link from "next/link";
-import { useParams, useSearchParams } from "next/navigation";
+import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
-import { CheckCircle2, Clock, Mail, MessageSquare, Search } from "lucide-react";
+import { CheckCircle2, Clock, CreditCard, Mail, MessageSquare, Search } from "lucide-react";
 
 import { QrTicket } from "@/components/qr-ticket";
 import { Alert } from "@/components/ui/alert";
@@ -14,9 +14,11 @@ import { Card } from "@/components/ui/card";
 import { Field } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
+import { useToast } from "@/components/ui/toast";
 import { api } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
-import { countdownLabel } from "@/lib/utils";
+import { openCheckout } from "@/lib/paystack";
+import { countdownLabel, naira } from "@/lib/utils";
 import { phoneSchema } from "@/lib/validation";
 import type { Booking } from "@/lib/types";
 
@@ -42,8 +44,11 @@ function Loading() {
 function BookingConfirmation() {
   const { ref } = useParams<{ ref: string }>();
   const params = useSearchParams();
+  const router = useRouter();
+  const { toast } = useToast();
   const isNew = params.get("new") === "1";
   const { user } = useAuth();
+  const [payingNow, setPayingNow] = React.useState(false);
 
   // Signed-in passengers are identified by their token; guests confirm with
   // the phone number on the booking, so a reference alone never leaks details.
@@ -151,6 +156,32 @@ function BookingConfirmation() {
                 : " for a short while"}
               . Complete payment to lock them in and get your QR ticket.
             </p>
+            {booking.payment && (
+              <Button
+                size="lg"
+                block
+                className="mt-4"
+                loading={payingNow}
+                loadingText="Opening checkout…"
+                onClick={async () => {
+                  if (!booking.payment) return;
+                  setPayingNow(true);
+                  await openCheckout(booking.payment, {
+                    onSuccess: (reference) => {
+                      router.push(`/booking/callback?reference=${reference}`);
+                    },
+                    onCancel: () => setPayingNow(false),
+                    onError: (msg) => {
+                      setPayingNow(false);
+                      toast(msg, "error");
+                    },
+                  });
+                }}
+              >
+                <CreditCard aria-hidden />
+                Pay {naira(booking.amount_kobo)} now
+              </Button>
+            )}
           </Alert>
         )}
 
