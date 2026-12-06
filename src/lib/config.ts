@@ -6,7 +6,7 @@ export const config = {
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "2348128000082",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@eshuttle.ng",
   contactPhone: process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "+234 812 800 0082",
-  socialHandle: process.env.NEXT_PUBLIC_SOCIAL_HANDLE ?? "@ecojindu.ng",
+  socialHandle: process.env.NEXT_PUBLIC_SOCIAL_HANDLE ?? "@eshuttle.ng",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://eshuttle.ng",
   siteName: process.env.NEXT_PUBLIC_SITE_NAME ?? "Ecojindu Shuttle",
 } as const;
