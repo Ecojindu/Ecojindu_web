@@ -11,6 +11,7 @@ export const config = {
   siteName: process.env.NEXT_PUBLIC_SITE_NAME ?? "Ecojindu Shuttle",
 } as const;
 
-export function whatsappLink(message = "Hi Ecojindu Shuttle, I'd like to book a seat.") {
+export function whatsappLink() {
+  const message = "Hi eshuttle, I would like to make a booking";
   return `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }

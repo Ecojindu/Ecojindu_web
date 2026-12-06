@@ -4,8 +4,6 @@ import { Instagram, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { Logo } from "@/components/brand";
 import { config, whatsappLink } from "@/lib/config";
 
-const FOOTER_WHATSAPP_MESSAGE = "Hi Ecojindu, I would like to book a seat.";
-
 const COLUMNS = [
   {
     title: "Travel",
@@ -51,7 +49,7 @@ export function SiteFooter() {
               Send a ticket photo or message {config.contactPhone} — same booking API as the web.
             </p>
             <a
-              href={whatsappLink(FOOTER_WHATSAPP_MESSAGE)}
+              href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 inline-flex h-14 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-leaf px-8 text-base font-semibold text-hero-tint shadow-soft transition-all duration-200 hover:bg-white/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-cream active:scale-[0.98] [&_svg]:size-[1.15em] [&_svg]:shrink-0"

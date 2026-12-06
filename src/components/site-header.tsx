@@ -123,7 +123,7 @@ export function SiteHeader() {
               className="bg-leaf px-5 font-bold text-hero-tint shadow-soft hover:bg-white/90"
             >
               <a
-                href={whatsappLink("Hi Ecojindu, I'd like to book a seat.")}
+                href={whatsappLink()}
                 target="_blank"
                 rel="noopener noreferrer"
               >

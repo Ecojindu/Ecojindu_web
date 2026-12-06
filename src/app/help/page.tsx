@@ -37,7 +37,7 @@ export default function HelpPage() {
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center">
                 <Button asChild variant="whatsapp" size="lg" className="sm:min-w-[14rem]">
                   <a
-                    href={whatsappLink("Hi Ecojindu, I need help with a booking.")}
+                    href={whatsappLink()}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
