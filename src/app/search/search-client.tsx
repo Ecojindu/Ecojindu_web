@@ -47,7 +47,7 @@ function SearchFallback({
   return (
     <div className="container py-8">
       <div className="mx-auto max-w-3xl">
-        <h1 className="text-2xl font-extrabold text-forest dark:text-cream-50">
+        <h1 className="type-h1 text-forest dark:text-cream-50">
           {initialRouteName ?? "Departures"}
         </h1>
         {typeof initialTripCount === "number" ? (
@@ -134,7 +134,7 @@ function SearchResults() {
       <div className="mx-auto max-w-3xl">
         {/* Header */}
         <div className="mb-6">
-          <h1 className="flex items-center gap-2 text-2xl font-extrabold tracking-tight text-forest dark:text-cream-50 sm:text-display-sm">
+          <h1 className="flex items-center gap-2 type-h1 text-forest dark:text-cream-50">
             <MapPin className="size-6 shrink-0 text-moss" aria-hidden />
             <span className="text-balance">{route?.name ?? "Departures"}</span>
           </h1>

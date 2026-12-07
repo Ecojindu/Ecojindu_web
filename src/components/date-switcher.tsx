@@ -82,7 +82,7 @@ export function DateSwitcher({
               <span className="text-sm font-bold">{humanDayLabel(date)}</span>
               <span
                 className={cn(
-                  "text-[10px] font-semibold",
+                  "type-caption font-semibold",
                   active ? "text-white/80" : soldOut ? "text-clay" : "text-ink-soft dark:text-cream-100/70",
                 )}
               >

@@ -23,7 +23,7 @@ export function OurServicesSection() {
               <p className="text-sm font-medium text-white/85">Our services</p>
               <h2
                 id="our-services-heading"
-                className="mt-3 max-w-md text-balance text-2xl font-extrabold leading-snug tracking-tight text-white sm:text-3xl lg:text-[2.15rem]"
+                className="mt-3 max-w-md text-balance type-h1 text-white"
               >
                 We get you to Sam Mbakwe on a fixed timetable — no waiting, no haggling.
               </h2>

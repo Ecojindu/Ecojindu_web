@@ -71,7 +71,7 @@ const SelectItem = React.forwardRef<
     ref={ref}
     className={cn(
       "relative flex min-h-[48px] w-full cursor-pointer select-none items-center rounded-lg",
-      "py-2.5 pl-3 pr-9 text-sm outline-none",
+      "py-2.5 pl-3 pr-9 text-base sm:text-sm outline-none",
       "focus:bg-leaf/12 data-[state=checked]:font-semibold data-[state=checked]:text-forest",
       "dark:text-cream-100 dark:focus:bg-white/10 dark:data-[state=checked]:text-cream-50",
       "data-[disabled]:pointer-events-none data-[disabled]:opacity-50",

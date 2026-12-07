@@ -215,5 +215,5 @@ Checklist:
 ---
 
 Ecojindu Shuttle · Nnenna Otti Bus Terminal, Umuahia, Abia State
-`jinduinc@gmail.com` · +234 812 800 0082 · @ecojindu.ng
+`hello@eshuttle.ng` · +234 812 800 0082 · @eshuttle.ng
 *Bridging Cities, Powering Green Mobility.*

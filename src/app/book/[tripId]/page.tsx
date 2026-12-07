@@ -189,7 +189,7 @@ function BookingFlow() {
     return (
       <div className="container py-16">
         <div className="mx-auto max-w-md text-center">
-          <h1 className="text-2xl font-extrabold text-forest">Departure not found</h1>
+          <h1 className="type-h1 text-forest">Departure not found</h1>
           <p className="mt-2 text-ink-muted">
             That departure may have left or been cancelled. Let&apos;s find you another.
           </p>

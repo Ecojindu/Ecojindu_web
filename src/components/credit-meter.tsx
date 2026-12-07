@@ -35,7 +35,7 @@ export function CreditMeter({
     >
       <div className="flex items-start justify-between gap-4">
         <div>
-          <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-leaf-light">
+          <p className="type-caption font-bold uppercase tracking-[0.18em] text-leaf-light">
             Ride credits
           </p>
           <p className="mt-1.5 flex items-baseline gap-1.5">

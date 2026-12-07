@@ -41,7 +41,7 @@ export default function ForgotPasswordPage() {
           <span className="mx-auto grid size-14 place-items-center rounded-2xl bg-leaf/15 dark:bg-leaf/20">
             <MailCheck className="size-7 text-moss dark:text-leaf" aria-hidden />
           </span>
-          <h1 className="mt-5 text-xl font-extrabold text-forest dark:text-cream-50">Check your inbox</h1>
+          <h1 className="mt-5 type-h1 text-forest dark:text-cream-50">Check your inbox</h1>
           <p className="mt-2 text-pretty text-sm leading-relaxed text-ink-muted dark:text-cream-100/70">
             If <strong className="text-ink dark:text-cream-50">{form.getValues("email")}</strong> has an account,
             a reset link is on its way. It&apos;s valid for 60 minutes.

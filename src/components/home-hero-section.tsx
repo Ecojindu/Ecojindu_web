@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 export function HomeHeroSection({ fareLabel: _fareLabel }: { fareLabel?: string }) {
   return (
     <section
-      className="relative flex min-h-[calc(100svh-60px)] min-h-[calc(100dvh-60px)] snap-start flex-col justify-center overflow-hidden bg-hero-tint pb-16 pt-6 sm:min-h-[500px] sm:py-10 lg:min-h-[540px] lg:py-12"
+      className="relative flex min-h-[calc(100svh-60px)] min-h-[calc(100dvh-60px)] snap-start flex-col justify-center overflow-hidden bg-hero-tint pb-24 pt-4 sm:min-h-[500px] sm:py-10 lg:min-h-[540px] lg:py-12"
       aria-label="Ride Smart. Arrive On Time. — e-Shuttle airport shuttle"
     >
       {/* ── Main Full-Bleed Background Image with Left-Side Partial Blur ── */}
@@ -45,19 +45,19 @@ export function HomeHeroSection({ fareLabel: _fareLabel }: { fareLabel?: string 
         {/* Left Side: Typography, CTAs & Value Props (over the blurred section) */}
         <div className="max-w-xl text-center sm:text-left">
           {/* Pill badge */}
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3.5 py-1 text-xs font-semibold text-white shadow-soft backdrop-blur-md">
+          <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3.5 py-1 type-caption font-semibold text-white shadow-soft backdrop-blur-md">
             <Zap className="size-3.5 text-leaf" aria-hidden />
             <span>100% Electric Airport Transfers</span>
           </div>
 
           {/* Headline with Typewriter */}
-          <h1 className="mt-3.5 text-balance text-3xl font-extrabold tracking-tight text-white sm:mt-4 sm:text-4xl md:text-5xl lg:text-6xl drop-shadow-sm">
-            Ride Smart. <br className="hidden sm:inline" />
+          <h1 className="mt-4 text-balance type-hero text-white sm:mt-5 drop-shadow-sm">
+            Ride Smart. <br />
             <TypewriterText text="Arrive On Time." />
           </h1>
 
           {/* Description */}
-          <p className="mt-3 max-w-lg text-pretty text-sm leading-relaxed text-white/90 drop-shadow-sm sm:mt-3.5 sm:text-base md:text-lg">
+          <p className="mt-3 max-w-lg text-pretty type-lead text-white/90 drop-shadow-sm sm:mt-3.5">
             Zero-emission electric shuttles.
             Upload your flight ticket or select your run—instant QR boarding pass ready to board.
           </p>
@@ -86,7 +86,7 @@ export function HomeHeroSection({ fareLabel: _fareLabel }: { fareLabel?: string 
           </div>
 
           {/* Trust points */}
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs font-medium text-white/90 sm:mt-7 sm:justify-start sm:text-sm">
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 type-ui font-medium text-white/90 sm:mt-7 sm:justify-start">
             <span className="inline-flex items-center gap-1.5">
               <Clock className="size-4 text-[#8FE029]" aria-hidden />
               <span>Daily departures</span>

@@ -57,7 +57,7 @@ function ResetForm() {
     return (
       <div className="container flex min-h-[70vh] items-center py-12">
         <Card className="mx-auto w-full max-w-md p-8 text-center">
-          <h1 className="text-xl font-extrabold text-forest dark:text-cream-50">This link is incomplete</h1>
+          <h1 className="type-h1 text-forest dark:text-cream-50">This link is incomplete</h1>
           <p className="mt-2 text-sm leading-relaxed text-ink-muted dark:text-cream-100/70">
             Open the reset link from your email exactly as we sent it, or request a new one.
           </p>

@@ -38,7 +38,7 @@ export default async function SearchPage({
       {/* Server-rendered summary — useful without JavaScript */}
       <noscript>
         <div className="container max-w-3xl py-8">
-          <h1 className="text-2xl font-extrabold text-forest">
+          <h1 className="type-h1 text-forest">
             {route?.name ?? "Find your departure"}
           </h1>
           <p className="mt-2 text-ink-muted">

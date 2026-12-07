@@ -44,7 +44,7 @@ const buttonVariants = cva(
           "disabled:bg-[#25D366]/40 disabled:text-[#0B3D1F]/50",
       },
       size: {
-        sm: "h-11 px-4 text-[13px]",
+        sm: "h-11 px-4 text-sm",
         md: "h-12 px-6",
         lg: "h-14 px-8 text-base",
         xl: "h-16 px-10 text-lg",

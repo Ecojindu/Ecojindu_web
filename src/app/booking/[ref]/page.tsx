@@ -91,7 +91,7 @@ function BookingConfirmation() {
     return (
       <div className="container py-12">
         <Card className="mx-auto max-w-md p-6 sm:p-8">
-          <h1 className="text-xl font-extrabold text-forest dark:text-cream-50">View booking {ref}</h1>
+          <h1 className="type-h1 text-forest dark:text-cream-50">View booking {ref}</h1>
           <p className="mt-2 text-sm text-ink-muted dark:text-cream-100/70">
             For your security, confirm the phone number on this booking.
           </p>
@@ -120,7 +120,7 @@ function BookingConfirmation() {
   if (!booking) {
     return (
       <div className="container py-16 text-center">
-        <h1 className="text-2xl font-extrabold text-forest dark:text-cream-50">Booking not found</h1>
+        <h1 className="type-h1 text-forest dark:text-cream-50">Booking not found</h1>
         <p className="mt-2 text-ink-muted dark:text-cream-100/70">We couldn&apos;t find a booking with that reference.</p>
         <Button asChild className="mt-6">
           <Link href="/manage">Look it up another way</Link>

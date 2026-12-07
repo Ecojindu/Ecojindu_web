@@ -55,14 +55,14 @@ export function Field({ label, htmlFor, error, hint, optional, children, classNa
         : children}
 
       {hint && !error && (
-        <p id={hintId} className="text-xs leading-relaxed text-ink-soft dark:text-cream-100/70">
+        <p id={hintId} className="type-ui leading-relaxed text-ink-soft dark:text-cream-100/70">
           {hint}
         </p>
       )}
 
       <div aria-live="polite" className="min-h-0">
         {error && (
-          <p id={errorId} className="flex items-start gap-1.5 text-xs font-medium text-clay">
+          <p id={errorId} className="type-ui flex items-start gap-1.5 font-medium text-clay">
             <AlertCircle className="mt-px size-3.5 shrink-0" aria-hidden />
             {error}
           </p>

@@ -374,7 +374,7 @@ function Charter() {
                   "We assign your driver and send the ticket.",
                 ].map((step, i) => (
                   <li key={step} className="flex gap-3">
-                    <span className="grid size-5 shrink-0 place-items-center rounded-full bg-forest text-[10px] font-extrabold text-white dark:bg-leaf dark:text-forest-dark">
+                    <span className="grid size-5 shrink-0 place-items-center rounded-full bg-forest type-caption font-extrabold text-white dark:bg-leaf dark:text-forest-dark">
                       {i + 1}
                     </span>
                     {step}
@@ -419,7 +419,7 @@ function Submitted({ charter, estimate }: { charter: CharterRequest; estimate: n
 
         <Card className="mt-7 p-6 text-left">
           <div className="rounded-xl bg-cream-100 p-4 text-center dark:bg-forest-dark/70">
-            <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-moss dark:text-leaf-light">
+            <p className="type-caption font-bold uppercase tracking-[0.18em] text-moss dark:text-leaf-light">
               Charter reference
             </p>
             <p className="tabular mt-1 font-mono text-3xl font-extrabold tracking-[0.12em] text-forest dark:text-cream-50">

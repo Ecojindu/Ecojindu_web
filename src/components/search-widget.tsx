@@ -143,7 +143,7 @@ export function SearchWidget({
               <span className="truncate sm:hidden">{item.shortLabel}</span>
               <span className="hidden truncate sm:inline">{item.label}</span>
               {!item.live && (
-                <span className="ml-0.5 hidden rounded-full bg-cream-300 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-ink-soft md:inline dark:bg-white/10 dark:text-cream-100/60">
+                <span className="ml-0.5 hidden rounded-full bg-cream-300 px-1.5 py-0.5 type-caption font-bold uppercase tracking-wide text-ink-soft md:inline dark:bg-white/10 dark:text-cream-100/60">
                   Soon
                 </span>
               )}
@@ -274,7 +274,7 @@ export function SearchWidget({
           </div>
 
           {seats > GROUP_THRESHOLD && service !== "charter" && (
-            <p className="mt-3 rounded-xl bg-leaf/[0.10] px-3.5 py-2.5 text-[13px] leading-relaxed text-moss-dark dark:bg-leaf/20 dark:text-leaf-light">
+            <p className="mt-3 rounded-xl bg-leaf/[0.10] px-3.5 py-2.5 type-ui leading-relaxed text-moss-dark dark:bg-leaf/20 dark:text-leaf-light">
               That&apos;s a group booking — we may be able to offer you better terms.{" "}
               <button
                 type="button"

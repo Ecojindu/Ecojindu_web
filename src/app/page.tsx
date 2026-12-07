@@ -62,11 +62,11 @@ export default async function HomePage() {
             </span>
             <h2
               id="services-heading"
-              className="mt-3 text-display-sm font-extrabold tracking-tight text-hero-tint sm:text-display-md dark:text-white"
+              className="mt-3 type-h1 text-hero-tint dark:text-white"
             >
               Tailored Travel for Every Passenger
             </h2>
-            <p className="mt-2 text-sm text-hero-tint/80 sm:text-base dark:text-white/75">
+            <p className="mt-2 type-lead text-hero-tint/80 dark:text-white/75">
               Whether you are flying solo, traveling weekly on business, or booking a private team
               delegation, e-Shuttle delivers prompt, comfortable, zero-emission travel.
             </p>
@@ -79,14 +79,14 @@ export default async function HomePage() {
                 <span className="grid size-12 place-items-center rounded-xl bg-hero-tint/90 text-white dark:bg-leaf dark:text-hero-tint">
                   <Ticket className="size-6" aria-hidden />
                 </span>
-                <h3 className="mt-5 text-lg font-bold text-hero-tint sm:text-xl dark:text-white">
+                <h3 className="mt-5 type-h2 text-hero-tint dark:text-white">
                   Scheduled Airport Shuttle
                 </h3>
-                <p className="mt-2 text-sm text-hero-tint/80 leading-relaxed dark:text-white/75">
+                <p className="mt-2 type-body text-hero-tint/80 dark:text-white/75">
                   Up to 4 departures daily between Umuahia and neighbouring airports.
                   Upload your flight ticket for instant matching or pick your departure time.
                 </p>
-                <ul className="mt-4 space-y-2 text-xs font-medium text-hero-tint/85 sm:text-sm dark:text-white/80">
+                <ul className="mt-4 space-y-2 type-ui font-medium text-hero-tint/85 dark:text-white/80">
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
                     Fixed route fares
@@ -116,18 +116,18 @@ export default async function HomePage() {
                   <CalendarCheck className="size-6" aria-hidden />
                 </span>
                 <div className="mt-5 flex items-center justify-between">
-                  <h3 className="text-lg font-bold text-hero-tint sm:text-xl dark:text-white">
+                  <h3 className="type-h2 text-hero-tint dark:text-white">
                     Subscription Passes
                   </h3>
-                  <span className="rounded-full bg-leaf/20 px-2.5 py-0.5 text-[0.6875rem] font-bold text-hero-tint dark:text-leaf">
+                  <span className="rounded-full bg-leaf/20 px-2.5 py-0.5 type-caption font-bold text-hero-tint dark:text-leaf">
                     Frequent Flyers
                   </span>
                 </div>
-                <p className="mt-2 text-sm text-hero-tint/80 leading-relaxed dark:text-white/75">
+                <p className="mt-2 type-body text-hero-tint/80 dark:text-white/75">
                   Prepaid travel tiers designed for regular fliers and organizations. Enjoy zero-payment
                   checkout, priority boarding, and substantial per-ride savings.
                 </p>
-                <ul className="mt-4 space-y-2 text-xs font-medium text-hero-tint/85 sm:text-sm dark:text-white/80">
+                <ul className="mt-4 space-y-2 type-ui font-medium text-hero-tint/85 dark:text-white/80">
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
                     Tier 1: 11 rides (3 months validity)
@@ -156,14 +156,14 @@ export default async function HomePage() {
                 <span className="grid size-12 place-items-center rounded-xl bg-hero-tint/10 text-hero-tint dark:bg-white/10 dark:text-white">
                   <Users className="size-6" aria-hidden />
                 </span>
-                <h3 className="mt-5 text-lg font-bold text-hero-tint sm:text-xl dark:text-white">
+                <h3 className="mt-5 type-h2 text-hero-tint dark:text-white">
                   Private &amp; Group Charter
                 </h3>
-                <p className="mt-2 text-sm text-hero-tint/80 leading-relaxed dark:text-white/75">
+                <p className="mt-2 type-body text-hero-tint/80 dark:text-white/75">
                   Reserve an entire vehicle for family/group trips, executive delegations,
                   weddings, or custom pickup locations across Abia and Imo State.
                 </p>
-                <ul className="mt-4 space-y-2 text-xs font-medium text-hero-tint/85 sm:text-sm dark:text-white/80">
+                <ul className="mt-4 space-y-2 type-ui font-medium text-hero-tint/85 dark:text-white/80">
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
                     Enjoy exclusive travel
@@ -206,11 +206,11 @@ export default async function HomePage() {
             </span>
             <h2
               id="terminals-heading"
-              className="mt-3 text-display-sm font-extrabold tracking-tight text-hero-tint sm:text-display-md dark:text-white"
+              className="mt-3 type-h1 text-hero-tint dark:text-white"
             >
               Abia ↔ South-Eastern Airport Hubs
             </h2>
-            <p className="mt-2 text-sm text-hero-tint/80 sm:text-base dark:text-white/75">
+            <p className="mt-2 type-lead text-hero-tint/80 dark:text-white/75">
               Strategically located at the Nnenna Otti bus terminal, Umuahia for seamless departures and arrivals.
             </p>
           </div>
@@ -222,11 +222,11 @@ export default async function HomePage() {
               </span>
               <h3 className="mt-4 font-bold text-hero-tint dark:text-white">UMH - QOW</h3>
               <p className="text-xs font-semibold text-leaf">Active route</p>
-              <div className="mt-3 flex items-center gap-2 text-xs font-semibold text-hero-tint/90 dark:text-white/80">
+              <div className="mt-3 flex items-center gap-2 type-ui font-semibold text-hero-tint/90 dark:text-white/80">
                 <Clock className="size-4 text-leaf" />
                 <span>On schedule</span>
               </div>
-              <p className="mt-2 text-xs text-hero-tint/80 leading-relaxed dark:text-white/70">
+              <p className="mt-2 type-ui leading-relaxed text-hero-tint/80 dark:text-white/70">
                 Direct trip from Umuahia to Sam mbakwe airport, Owerri. Estimated transit time 50 minutes.
               </p>
             </div>
@@ -237,11 +237,11 @@ export default async function HomePage() {
               </span>
               <h3 className="mt-4 font-bold text-hero-tint dark:text-white">UMH - UYO</h3>
               <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">Coming soon</p>
-              <div className="mt-3 flex items-center gap-2 text-xs font-semibold text-hero-tint/90 dark:text-white/80">
+              <div className="mt-3 flex items-center gap-2 type-ui font-semibold text-hero-tint/90 dark:text-white/80">
                 <Clock className="size-4 text-leaf" />
                 <span>On schedule</span>
               </div>
-              <p className="mt-2 text-xs text-hero-tint/80 leading-relaxed dark:text-white/70">
+              <p className="mt-2 type-ui leading-relaxed text-hero-tint/80 dark:text-white/70">
                 Direct trip from Umuahia to Victor Attah airport, Uyo. Estimated transit time 120 minutes.
               </p>
             </div>
@@ -252,11 +252,11 @@ export default async function HomePage() {
               </span>
               <h3 className="mt-4 font-bold text-hero-tint dark:text-white">ABA - UYO</h3>
               <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">Coming soon</p>
-              <div className="mt-3 flex items-center gap-2 text-xs font-semibold text-hero-tint/90 dark:text-white/80">
+              <div className="mt-3 flex items-center gap-2 type-ui font-semibold text-hero-tint/90 dark:text-white/80">
                 <Clock className="size-4 text-leaf" />
                 <span>To be communicated</span>
               </div>
-              <p className="mt-2 text-xs text-hero-tint/80 leading-relaxed dark:text-white/70">
+              <p className="mt-2 type-ui leading-relaxed text-hero-tint/80 dark:text-white/70">
                 To be communicated.
               </p>
             </div>
@@ -300,15 +300,15 @@ export default async function HomePage() {
                 <Zap className="size-3.5 fill-current" aria-hidden />
                 Zero Tailpipe Emissions
               </div>
-              <h2 className="mt-2 text-xl font-extrabold text-white drop-shadow-sm sm:text-2xl lg:text-3xl">
+              <h2 className="mt-2 type-h2 font-extrabold text-white drop-shadow-sm lg:text-3xl">
                 100% Electric · Tech-driven mobility EV Shuttles
               </h2>
-              <p className="mt-1.5 max-w-2xl text-xs text-white/95 leading-relaxed drop-shadow-sm sm:text-sm">
+              <p className="mt-1.5 max-w-2xl type-ui leading-relaxed text-white/95 drop-shadow-sm sm:text-base">
                 Quiet, air-conditioned, zero-tailpipe travel between Abia state hubs and South-eastern
                 Airports and other destinations. Certified drivers, onboard safety, and dependable scheduling.
               </p>
 
-              <div className="mt-3.5 flex flex-wrap items-center gap-2.5 text-xs font-semibold text-white sm:text-sm">
+              <div className="mt-3.5 flex flex-wrap items-center gap-2.5 type-ui font-semibold text-white">
                 <div className="inline-flex items-center gap-1.5 rounded-lg border border-white/20 bg-black/25 px-3 py-1.5 backdrop-blur-sm">
                   <BatteryCharging className="size-3.5 text-leaf" aria-hidden />
                   <span>100% Electric</span>
@@ -329,10 +329,10 @@ export default async function HomePage() {
       {/* 8. Final Conversion CTA */}
       <section className="border-t border-cream-300/80 bg-cream-50 py-12 sm:py-16 dark:border-white/10 dark:bg-[var(--page-bg)]">
         <div className="container max-w-4xl text-center">
-          <h2 className="text-display-sm font-extrabold tracking-tight text-hero-tint sm:text-display-md dark:text-white">
+          <h2 className="type-h1 text-hero-tint dark:text-white">
             Ready to Catch Your Flight?
           </h2>
-          <p className="mx-auto mt-2 max-w-lg text-sm text-hero-tint/80 sm:text-base dark:text-white/75">
+          <p className="mx-auto mt-2 max-w-lg type-lead text-hero-tint/80 dark:text-white/75">
             Book your seat online in under two minutes, or check our FAQ for answers
             to common questions.
           </p>

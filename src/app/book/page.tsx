@@ -27,10 +27,10 @@ export default function BookPage() {
             <Zap className="size-3.5 fill-current" aria-hidden />
             <span>100% Electric Airport Transfers</span>
           </div>
-          <h1 className="mt-3 text-2xl font-extrabold tracking-tight text-hero-tint sm:text-3xl lg:text-4xl dark:text-white">
+          <h1 className="mt-3 type-h1 text-hero-tint dark:text-white">
             Book Your Airport Shuttle
           </h1>
-          <p className="mt-2 text-sm leading-relaxed text-hero-tint/85 sm:text-base dark:text-white/80">
+          <p className="mt-2 type-lead text-hero-tint/85 dark:text-white/80">
             Scheduled EV rides between Umuahia, Aba, and Sam Mbakwe Airport (Owerri). Upload your
             flight ticket for automated matching or pick your route and departure below.
           </p>
@@ -45,7 +45,7 @@ export default function BookPage() {
         </div>
 
         {/* Trust Badges */}
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-xs text-hero-tint/75 sm:text-sm dark:text-white/60">
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-6 type-ui text-hero-tint/75 dark:text-white/60">
           <span className="flex items-center gap-1.5">
             <ShieldCheck className="size-4 text-leaf" aria-hidden />
             Guaranteed flight departure timing

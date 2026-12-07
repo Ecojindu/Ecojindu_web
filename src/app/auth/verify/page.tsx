@@ -68,7 +68,7 @@ function VerifyForm() {
   if (!phone) {
     return (
       <div className="container py-16 text-center">
-        <h1 className="text-2xl font-extrabold text-forest dark:text-cream-50">No phone number to verify</h1>
+        <h1 className="type-h1 text-forest dark:text-cream-50">No phone number to verify</h1>
         <Button asChild className="mt-6">
           <Link href="/auth/login">Sign in first</Link>
         </Button>

@@ -21,7 +21,7 @@ export function LegalPage({
           <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">{title}</h1>
           <p className="mt-2 text-sm text-hero-tint/80">Last updated {LEGAL_LAST_UPDATED}</p>
           <p className="mt-5 text-base leading-relaxed">{intro}</p>
-          <div className="mt-8 space-y-8 text-[15px] leading-relaxed [&_h2]:text-xl [&_h2]:font-bold [&_li]:mt-1.5 [&_p]:mt-2 [&_ul]:mt-2 [&_ul]:list-disc [&_ul]:pl-5">
+          <div className="mt-8 space-y-8 type-body [&_h2]:text-xl [&_h2]:font-bold [&_li]:mt-1.5 [&_p]:mt-2 [&_ul]:mt-2 [&_ul]:list-disc [&_ul]:pl-5">
             {children}
           </div>
           <p className="mt-10 border-t border-hero-tint/15 pt-6 text-sm">

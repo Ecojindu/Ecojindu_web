@@ -51,7 +51,7 @@ export function QrTicket({
         <div className="bg-forest px-6 py-5 text-white dark:bg-forest-light">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-leaf-light">
+              <p className="type-caption font-bold uppercase tracking-[0.18em] text-leaf-light">
                 Boarding pass
               </p>
               <p className="mt-1 text-lg font-extrabold tracking-tight text-white">e-Shuttle</p>
@@ -62,7 +62,7 @@ export function QrTicket({
 
         {/* Reference */}
         <div className="border-b border-dashed border-cream-400 px-6 py-5 text-center dark:border-white/15">
-          <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-moss dark:text-leaf-light">
+          <p className="type-caption font-bold uppercase tracking-[0.18em] text-moss dark:text-leaf-light">
             Booking reference
           </p>
           <p className="tabular mt-1 font-mono text-3xl font-extrabold tracking-[0.12em] text-forest dark:text-cream-50">

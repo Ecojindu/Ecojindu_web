@@ -36,7 +36,7 @@ export function HowItWorksSection() {
         <div className="mx-auto max-w-5xl">
           <h2
             id="how-it-works-heading"
-            className="text-center text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl"
+            className="text-center type-h1 text-white lg:text-5xl"
           >
             How it works
           </h2>
@@ -54,13 +54,13 @@ export function HowItWorksSection() {
 
                 {/* Content Block */}
                 <div className="mt-6 flex flex-1 flex-col items-start sm:mt-8">
-                  <h3 className="text-xl font-extrabold tracking-tight text-[#0F291B] sm:text-2xl">
+                  <h3 className="type-h2 font-extrabold text-[#0F291B]">
                     {item.title}
                   </h3>
-                  <p className="mt-1.5 text-sm font-bold text-[#0F291B] sm:text-base">
+                  <p className="mt-1.5 type-ui font-bold text-[#0F291B] sm:text-base">
                     {item.step}
                   </p>
-                  <p className="mt-3 text-xs font-medium leading-relaxed text-[#1C3E2A]/90 sm:text-sm">
+                  <p className="mt-3 type-ui font-medium leading-relaxed text-[#1C3E2A]/90 sm:text-base">
                     {item.body}
                   </p>
                 </div>

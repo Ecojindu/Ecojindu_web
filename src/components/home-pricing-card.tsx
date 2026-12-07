@@ -27,7 +27,7 @@ export function HomePricingCard({
     >
       <h3
         id="hero-pricing-heading"
-        className="text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-hero-tint/75 sm:text-xs"
+        className="type-caption font-semibold uppercase tracking-[0.14em] text-hero-tint/75"
       >
         Pricing per seat
       </h3>

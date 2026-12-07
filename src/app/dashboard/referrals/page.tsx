@@ -141,7 +141,7 @@ export default function DashboardReferralsPage() {
 
               <div className="space-y-3 lg:col-span-5">
                 <div className="rounded-2xl border border-white/15 bg-white/10 p-3.5">
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">
+                  <p className="type-caption font-bold uppercase tracking-wider text-white/65">
                     Your Referral Code
                   </p>
                   <div className="mt-1 flex items-center justify-between gap-2">
@@ -266,7 +266,7 @@ function StatTile({
 }) {
   return (
     <Card className={`p-4 ${highlight ? "border-moss/40 bg-[#EAF5EC]/60 dark:bg-leaf/10" : ""}`}>
-      <p className="text-[11px] font-bold uppercase tracking-wider text-ink-soft dark:text-cream-100/70">
+      <p className="type-caption font-bold uppercase tracking-wider text-ink-soft dark:text-cream-100/70">
         {label}
       </p>
       <p className="tabular mt-1.5 text-2xl font-extrabold text-forest dark:text-cream-50">

@@ -43,11 +43,11 @@ export function HomeReviewsSection() {
           </span>
           <h2
             id="reviews-heading"
-            className="mt-3 text-display-sm font-extrabold tracking-tight text-hero-tint sm:text-display-md dark:text-white"
+            className="mt-3 type-h1 text-hero-tint dark:text-white"
           >
             What Our Passengers Say
           </h2>
-          <p className="mt-2 text-sm text-hero-tint/80 sm:text-base dark:text-white/75">
+          <p className="mt-2 type-lead text-hero-tint/80 dark:text-white/75">
             Real experiences from daily commuters, business executives, and frequent airport flyers.
           </p>
         </div>
@@ -66,7 +66,7 @@ export function HomeReviewsSection() {
                 </div>
 
                 {/* Review Body Text in White */}
-                <p className="mt-5 text-sm sm:text-base leading-relaxed text-white/95">
+                <p className="mt-5 type-body text-white/95">
                   &ldquo;{review.comment}&rdquo;
                 </p>
               </div>
@@ -76,7 +76,7 @@ export function HomeReviewsSection() {
                 <h3 className="text-base sm:text-lg font-bold text-white tracking-tight">
                   {review.name}
                 </h3>
-                <p className="mt-1 text-xs sm:text-sm text-white/80 font-medium">
+                <p className="mt-1 type-ui text-white/80 font-medium">
                   {review.title}
                 </p>
               </div>

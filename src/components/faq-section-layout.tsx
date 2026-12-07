@@ -48,11 +48,11 @@ export function FaqSectionLayout({
       <div className="relative px-5 py-8 sm:px-8 sm:py-10 lg:px-10 lg:py-12">
         <Heading
           id={headingId}
-          className="text-center text-display-sm font-extrabold tracking-tight text-hero-tint sm:text-display-md"
+          className="text-center type-h1 text-hero-tint"
         >
           {heading}
         </Heading>
-        <p className="mx-auto mt-3 max-w-lg text-center text-sm text-hero-tint/85 sm:text-base">
+        <p className="mx-auto mt-3 max-w-lg text-center type-lead text-hero-tint/85">
           {description}
         </p>
 

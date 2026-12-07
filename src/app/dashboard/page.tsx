@@ -195,7 +195,7 @@ function Dashboard() {
               {item.label}
               {"count" in item && item.count > 0 && (
                 <span
-                  className={`tabular rounded-full px-1.5 text-[11px] ${
+                  className={`tabular rounded-full px-1.5 type-caption ${
                     tab === item.id ? "bg-white/20 dark:bg-forest/20" : "bg-cream-200 dark:bg-white/10 dark:text-cream-100"
                   }`}
                 >

@@ -134,15 +134,15 @@ export function SectionHeading({
   return (
     <div className={cn(align === "center" && "mx-auto max-w-2xl text-center", className)}>
       {eyebrow && (
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-forest dark:text-cream-100/75">
+        <p className="mb-3 type-caption font-bold uppercase tracking-[0.16em] text-forest dark:text-cream-100/75">
           {eyebrow}
         </p>
       )}
-      <h2 className="text-balance text-display-sm font-extrabold text-forest dark:text-cream-50 sm:text-display-md">
+      <h2 className="text-balance type-h1 text-forest dark:text-cream-50">
         {title}
       </h2>
       {description && (
-        <p className="mt-4 text-pretty text-base leading-relaxed text-ink-muted dark:text-cream-100/80 sm:text-lg">
+        <p className="mt-4 text-pretty type-lead text-ink-muted dark:text-cream-100/80">
           {description}
         </p>
       )}

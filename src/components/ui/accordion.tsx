@@ -50,7 +50,7 @@ const AccordionContent = React.forwardRef<
     className="overflow-hidden data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
     {...props}
   >
-    <div className={cn("pb-5 pr-8 text-[15px] leading-relaxed text-ink-muted dark:text-cream-100/80", className)}>
+    <div className={cn("pb-5 pr-8 type-body text-ink-muted dark:text-cream-100/80", className)}>
       {children}
     </div>
   </AccordionPrimitive.Content>

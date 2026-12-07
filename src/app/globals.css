@@ -111,6 +111,44 @@
     @apply mx-auto w-full max-w-5xl px-4 sm:px-6 lg:px-8;
   }
 
+  /* ── Unified Responsive Typography Scale ───────────────────────────────── */
+  .type-hero {
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+
+  .type-h1 {
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+  }
+
+  .type-h2 {
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+  }
+
+  .type-lead {
+    @apply text-base leading-relaxed sm:text-lg;
+  }
+
+  .type-body {
+    @apply text-[0.9375rem] leading-relaxed sm:text-base;
+  }
+
+  .type-ui {
+    @apply text-sm leading-snug;
+  }
+
+  .type-caption {
+    @apply text-xs leading-snug;
+  }
+
   .shimmer {
     @apply relative overflow-hidden bg-cream-200 dark:bg-[var(--surface)];
   }

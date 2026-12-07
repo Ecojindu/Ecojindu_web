@@ -16,7 +16,7 @@ const badgeVariants = cva(
         outline: "border border-cream-400 bg-white text-ink-muted dark:border-white/20 dark:bg-transparent dark:text-cream-100",
       },
       size: {
-        sm: "px-2.5 py-0.5 text-[11px]",
+        sm: "px-2.5 py-0.5 text-xs",
         md: "px-3 py-1 text-xs",
       },
     },

@@ -98,7 +98,7 @@ function CharterDetailView() {
     return (
       <div className="container max-w-md py-12">
         <Card className="p-6 sm:p-8">
-          <h1 className="text-xl font-extrabold text-forest dark:text-cream-50">
+          <h1 className="type-h1 text-forest dark:text-cream-50">
             Charter {reference}
           </h1>
           <p className="mt-2 text-sm text-ink-muted dark:text-cream-100/75">

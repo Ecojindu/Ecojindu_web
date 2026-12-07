@@ -222,7 +222,7 @@ export default function ConfirmPage() {
   if (!state) {
     return (
       <div className="container max-w-lg py-16 text-center">
-        <h1 className="text-2xl font-extrabold text-forest">Start with your flight ticket</h1>
+        <h1 className="type-h1 text-forest">Start with your flight ticket</h1>
         <p className="mt-2 text-ink-muted">Upload a ticket on the home screen to continue.</p>
         <Button asChild className="mt-6">
           <Link href="/">Upload &amp; Go</Link>
