@@ -134,7 +134,7 @@ export default async function HomePage() {
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
-                    Tier 3: Accumulate rides.
+                    Tier 2: 50 trips (12 months validity)
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="size-4 text-leaf" />
@@ -160,7 +160,7 @@ export default async function HomePage() {
                   Private &amp; Group Charter
                 </h3>
                 <p className="mt-2 text-sm text-hero-tint/80 leading-relaxed dark:text-white/75">
-                  Reserve an entire 14-seat EV minibus exclusively for family trips, executive delegations,
+                  Reserve an entire vehicle for family/group trips, executive delegations,
                   weddings, or custom pickup locations across Abia and Imo State.
                 </p>
                 <ul className="mt-4 space-y-2 text-xs font-medium text-hero-tint/85 sm:text-sm dark:text-white/80">
@@ -224,7 +224,7 @@ export default async function HomePage() {
               <p className="text-xs font-semibold text-leaf">Active route</p>
               <div className="mt-3 flex items-center gap-2 text-xs font-semibold text-hero-tint/90 dark:text-white/80">
                 <Clock className="size-4 text-leaf" />
-                <span>06:15 · 09:00 · 12:00 · 15:00</span>
+                <span>On schedule</span>
               </div>
               <p className="mt-2 text-xs text-hero-tint/80 leading-relaxed dark:text-white/70">
                 Direct trip from Umuahia to Sam mbakwe airport, Owerri. Estimated transit time 50 minutes.
@@ -239,7 +239,7 @@ export default async function HomePage() {
               <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">Coming soon</p>
               <div className="mt-3 flex items-center gap-2 text-xs font-semibold text-hero-tint/90 dark:text-white/80">
                 <Clock className="size-4 text-leaf" />
-                <span>06:15 · 09:00 · 12:00 · 15:00</span>
+                <span>On schedule</span>
               </div>
               <p className="mt-2 text-xs text-hero-tint/80 leading-relaxed dark:text-white/70">
                 Direct trip from Umuahia to Victor Attah airport, Uyo. Estimated transit time 120 minutes.

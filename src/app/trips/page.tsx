@@ -41,7 +41,7 @@ export default function TripsPage() {
             My trips
           </h1>
           <p className="mt-2 text-pretty text-ink-muted dark:text-cream-100/75">
-            Sign in to see upcoming QR tickets, or look up a booking with your reference and phone.
+            Sign in to view your dashboard or manage your booking with your reference and phone number.
           </p>
         </header>
         <div className="mx-auto mt-10 flex max-w-md flex-col gap-3 sm:mt-12">

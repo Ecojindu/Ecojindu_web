@@ -89,7 +89,7 @@ export function HomeHeroSection({ fareLabel: _fareLabel }: { fareLabel?: string 
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs font-medium text-white/90 sm:mt-7 sm:justify-start sm:text-sm">
             <span className="inline-flex items-center gap-1.5">
               <Clock className="size-4 text-[#8FE029]" aria-hidden />
-              <span>4 departures daily</span>
+              <span>Daily departures</span>
             </span>
             <span className="hidden h-3.5 w-px bg-white/30 sm:inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1.5">
